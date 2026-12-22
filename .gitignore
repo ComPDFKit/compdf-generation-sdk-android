@@ -1,3 +1,6 @@
+license*.xml
+*.jks
+*.keystore
 *.iml
 .gradle/
 /local.properties

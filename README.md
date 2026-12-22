@@ -199,7 +199,7 @@ try (PdfLayoutDocument layout = CPDFGeneration.createPdfLayoutDocument(LayoutPag
    cd compdf-generation-sdk-android
    ```
 2. Open the root folder in **Android Studio**.
-3. Replace `app/src/main/assets/license_key_android.xml` with your ComPDF license file if needed, then run `:app`.
+3. Place your ComPDF license at `app/src/main/assets/license_key_android.xml`, then run `:app`.
 
 ## License & Support
 
