@@ -1,0 +1,90 @@
+From: sender@example.invalid
+To: reader@example.invalid
+Subject: MailSample
+Date: Mon, 30 Nov 2026 10:00:00 +0000
+MIME-Version: 1.0
+Content-Type: multipart/related; boundary="android-native-fixture-20261202"
+
+--android-native-fixture-20261202
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<html><body><p>MailNativeBody</p><img width=3D"20" height=3D"20" src=3D"cid:t=
+est-png"><img width=3D"20" height=3D"20" src=3D"cid:test-jpeg"><img width=3D"=
+20" height=3D"20" src=3D"cid:test-gif"><img width=3D"20" height=3D"20" src=3D=
+"cid:test-webp"><img width=3D"20" height=3D"20" src=3D"cid:test-bmp"></body><=
+/html>
+
+--android-native-fixture-20261202
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Disposition: inline; filename="test.png"
+Content-ID: <test-png>
+MIME-Version: 1.0
+
+iVBORw0KGgoAAAANSUhEUgAAAAoAAAAMCAIAAADUCbv3AAAAIElEQVR4nGPUMBJhwA2Y8MgxECu9
+5bkRVmlGOtg9GKUBA3YCwKLcSZgAAAAASUVORK5CYII=
+
+--android-native-fixture-20261202
+Content-Type: image/jpeg
+Content-Transfer-Encoding: base64
+Content-Disposition: inline; filename="test.jpeg"
+Content-ID: <test-jpeg>
+MIME-Version: 1.0
+
+/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0a
+HBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIy
+MjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAANAAsDASIA
+AhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQA
+AAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3
+ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWm
+p6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEA
+AwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSEx
+BhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElK
+U1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3
+uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDhaKKK
+4AP/2Q==
+
+--android-native-fixture-20261202
+Content-Type: image/gif
+Content-Transfer-Encoding: base64
+Content-Disposition: inline; filename="test.gif"
+Content-ID: <test-gif>
+MIME-Version: 1.0
+
+R0lGODdhDAAOAIEAAGRkPNwZRgAAAAAAACwAAAAADAAOAAAIGQABCBxIsKDBgwgFBkjIsKHDhxAj
+SpzoMCAAOw==
+
+--android-native-fixture-20261202
+Content-Type: image/webp
+Content-Transfer-Encoding: base64
+Content-Disposition: inline; filename="test.webp"
+Content-ID: <test-webp>
+MIME-Version: 1.0
+
+UklGRjgAAABXRUJQVlA4ICwAAABwAQCdASoNAA8AAUAmJZACdAFAAAD+2jsKE2HwkV9avrb9o0qg
+4ADkneIAAA==
+
+--android-native-fixture-20261202
+Content-Type: image/bmp
+Content-Transfer-Encoding: base64
+Content-Disposition: inline; filename="test.bmp"
+Content-ID: <test-bmp>
+MIME-Version: 1.0
+
+Qk32AgAAAAAAADYAAAAoAAAADgAAABAAAAABABgAAAAAAMACAADEDgAAxA4AAAAAAAAAAAAAZJag
+ZJagZJagZJagZJagZJagZJagZJagZJagZJagZJagZJagZJagZJagAABklqBklqBklqBklqBklqBk
+lqBklqBklqBklqBklqBklqBklqBklqBklqAAAGSWoGSWoGSWoGSWoGSWoGSWoGSWoGSWoGSWoGSW
+oGSWoGSWoGSWoGSWoAAAZJagZJagZJagZJagZJagZJagZJagZJagZJagZJagZJagZJagZJagZJag
+AABklqBklqBklqBklqBklqBklqBklqBklqBklqBklqBklqBklqBklqBklqAAAGSWoGSWoGSWoGSW
+oGSWoGSWoGSWoGSWoGSWoGSWoGSWoGSWoGSWoGSWoAAAZJagZJagZJagZJagZJagZJagZJagZJag
+ZJagZJagZJagZJagZJagZJagAABklqBklqBklqBklqBklqBklqBklqBklqBklqBklqBklqBklqBk
+lqBklqAAAGSWoGSWoGSWoGSWoGSWoGSWoGSWoGSWoGSWoGSWoGSWoGSWoGSWoGSWoAAAZJagZJag
+ZJagZJagZJagZJagZJagZJagZJagZJagZJagZJagZJagZJagAABklqBklqBklqBklqBklqBklqBk
+lqBklqBklqBklqBklqBklqBklqBklqAAAGSWoGSWoGSWoGSWoGSWoGSWoGSWoGSWoGSWoGSWoGSW
+oGSWoGSWoGSWoAAAZJagZJagRhncZJagZJagZJagZJagZJagZJagZJagZJagZJagZJagZJagAABk
+lqBklqBklqBklqBklqBklqBklqBklqBklqBklqBklqBklqBklqBklqAAAGSWoGSWoGSWoGSWoGSW
+oGSWoGSWoGSWoGSWoGSWoGSWoGSWoGSWoGSWoAAAZJagZJagZJagZJagZJagZJagZJagZJagZJag
+ZJagZJagZJagZJagZJagAAA=
+
+--android-native-fixture-20261202--

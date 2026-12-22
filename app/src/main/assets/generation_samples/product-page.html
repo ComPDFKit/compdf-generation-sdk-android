@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ComPDF Generation Overview</title>
+<style>
+  body { font-family: sans-serif; color: #1e293b; margin: 0; padding: 8px 4px; font-size: 13px; line-height: 1.6; }
+  .hero { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 12px; padding: 18px 20px; margin-bottom: 18px; }
+  .hero h1 { margin: 0 0 6px 0; font-size: 22px; color: #1e3a8a; }
+  .hero p { margin: 0; color: #334155; }
+  table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+  th { background: #1a56db; color: #ffffff; text-align: left; padding: 9px 12px; font-size: 12px; }
+  td { border: 1px solid #cbd5e1; padding: 9px 12px; font-size: 12px; }
+  tr:nth-child(even) td { background: #f8fafc; }
+</style>
+</head>
+<body>
+  <div class="hero">
+    <h1>ComPDF Generation SDK for Android</h1>
+    <p>Generate production-ready PDF documents from HTML, JSON templates, EML/MSG emails, and programmatic layouts.</p>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Capability</th>
+        <th>Primary API</th>
+        <th>Typical Use Case</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>HTML to PDF</td>
+        <td>CPDFGeneration.convertHtml</td>
+        <td>Web articles, dashboards, and styled reports</td>
+      </tr>
+      <tr>
+        <td>Template + JSON</td>
+        <td>CPDFGeneration.renderHtmlTemplate</td>
+        <td>Dynamic invoices, receipts, and contracts</td>
+      </tr>
+      <tr>
+        <td>Email to PDF</td>
+        <td>CPDFGeneration.convertEmail</td>
+        <td>EML and Outlook MSG archiving with diagnostics</td>
+      </tr>
+      <tr>
+        <td>Programmatic Layout</td>
+        <td>PdfLayoutDocument</td>
+        <td>Structured tables, cards, and mixed page sizes</td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>

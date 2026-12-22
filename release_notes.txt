@@ -1,0 +1,12 @@
+***Release Date: Dec. 15, 2026***
+Version 2.0.0
+
+New Features
+1. Added support for converting HTML to PDF, including custom resource loading, page configuration, and document outline generation.
+2. Added HTML template rendering support for dynamically generating HTML content using JSON data.
+3. Added support for parsing EML and MSG email messages and converting them to PDF, including email attachment handling.
+4. Added programmatic PDF layout APIs for creating paragraphs, text, images, tables, lists, and containers.
+5. Added document layout styling options, including fonts, background colors, borders, rounded corners, margins, padding, and alignment.
+6. Added support for inserting HTML content as layout elements into PDF documents.
+7. Added support for saving generated PDF documents to files or output streams.
+8. Added support for opening generated PDF documents directly in the PDF reader for viewing and annotation without saving them to local files first.

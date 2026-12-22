@@ -1,0 +1,59 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.compdfkit.generation.samples'
+    compileSdk rootProject.ext.android.COMPILESDK
+
+    defaultConfig {
+        applicationId "com.compdfkit.pdfviewer"
+        minSdk rootProject.ext.android.MINSDK
+        targetSdk rootProject.ext.android.TARGETSDK
+        versionCode rootProject.ext.android.VERSIONCODE
+        versionName rootProject.ext.mavenPublish.GENERATION_PUBLISH_VERSION
+        ndk {
+            abiFilters 'arm64-v8a'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+        debug {
+            debuggable true
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    lint {
+        abortOnError false
+    }
+}
+
+dependencies {
+    // >>> SDK_DEPENDENCIES_START
+    implementation "com.compdf:compdfkit-generation:${rootProject.ext.mavenPublish.GENERATION_PUBLISH_VERSION}"
+    implementation "com.compdf:compdfkit:${rootProject.ext.mavenPublish.PUBLISH_VERSION}"
+    implementation "com.compdf:compdfkit-ui:${rootProject.ext.mavenPublish.PUBLISH_VERSION}"
+    // <<< SDK_DEPENDENCIES_END
+
+    // Material Design 3 and AndroidX UI components
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'androidx.core:core:1.12.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.recyclerview:recyclerview:1.3.2'
+    implementation 'androidx.documentfile:documentfile:1.0.1'
+    implementation 'com.google.android.material:material:1.12.0'
+
+    // Runtime dependencies required by standalone ComPDFKit-UI AAR
+    implementation 'com.github.bumptech.glide:glide:4.12.0'
+    annotationProcessor 'com.github.bumptech.glide:compiler:4.12.0'
+}

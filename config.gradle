@@ -1,0 +1,12 @@
+ext {
+    android = [
+            COMPILESDK: 36,
+            MINSDK: 23,
+            TARGETSDK: 36,
+            VERSIONCODE: 1018
+    ]
+    mavenPublish = [
+            PUBLISH_VERSION            : "3.4.0",
+            GENERATION_PUBLISH_VERSION : "2.0.0"
+    ]
+}

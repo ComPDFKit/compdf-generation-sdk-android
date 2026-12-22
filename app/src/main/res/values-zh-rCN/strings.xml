@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ComPDF Generation</string>
+    <string name="hub_title">ComPDF Generation</string>
+    <string name="hub_version_badge">v2.0.0</string>
+    <string name="hub_hero_tagline">HTML、模板、邮件与\n编程式布局一键生成 PDF</string>
+    <string name="hub_section_scenarios">功能场景</string>
+    <string name="hub_section_quick_presets">快捷预设</string>
+
+    <string name="scenario_html_title">HTML 转 PDF</string>
+    <string name="scenario_html_desc">网页排版、CSS 媒体与页眉页脚</string>
+    <string name="scenario_html_api">convertHtml</string>
+
+    <string name="scenario_template_title">模板 + JSON</string>
+    <string name="scenario_template_desc">动态账单与业务报告</string>
+    <string name="scenario_template_api">renderHtmlTemplate</string>
+
+    <string name="scenario_email_title">邮件转 PDF</string>
+    <string name="scenario_email_desc">EML 与 MSG 邮件及附件解析</string>
+    <string name="scenario_email_api">convertEmail</string>
+
+    <string name="scenario_layout_title">编程式布局</string>
+    <string name="scenario_layout_desc">表格、卡片与多纸张混排</string>
+    <string name="scenario_layout_api">PdfLayoutDocument</string>
+
+    <string name="preset_tech_article">技术文章</string>
+    <string name="preset_invoice_json">账单 JSON</string>
+    <string name="preset_business_eml">商务 EML</string>
+    <string name="preset_delivery_report">布局报告</string>
+
+    <!-- Configuration labels -->
+    <string name="config_preset">预设样例</string>
+    <string name="config_css_media">CSS 媒体类型</string>
+    <string name="config_email_format">邮件格式</string>
+    <string name="config_paper_size">纸张尺寸</string>
+    <string name="config_fixture">样例文件</string>
+    <string name="config_html_source">HTML 源码</string>
+    <string name="config_template_html">HTML 模板（Inja 语法）</string>
+    <string name="config_template_json">JSON 数据</string>
+    <string name="config_layout_title">第 1 页标题（A4）</string>
+    <string name="config_layout_body">第 1 页正文</string>
+    <string name="config_layout_page2_body">第 2 页正文（US Letter）</string>
+    <string name="config_pick_local_file">选择本地文件</string>
+    <string name="config_using_bundled_fixture">使用内置样例</string>
+    <string name="config_margins">页边距</string>
+    <string name="config_header_footer">页眉与页脚</string>
+    <string name="config_header_title">页眉标题</string>
+    <string name="config_email_include_headers">包含邮件头</string>
+    <string name="config_email_attachments">附件清单</string>
+    <string name="config_email_recover_eml">EML 容错恢复</string>
+    <string name="config_email_parse_diagnostics">解析诊断信息</string>
+    <string name="config_layout_second_page">追加第 2 页（US Letter）</string>
+    <string name="config_layout_html_snippet">嵌入 HTML 片段</string>
+
+    <!-- Actions & status -->
+    <string name="action_reset_defaults">恢复默认</string>
+    <string name="action_generate_pdf">生成 PDF</string>
+    <string name="action_ok">确定</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_apply">应用</string>
+    <string name="action_share_pdf">分享 PDF</string>
+    <string name="status_preparing_share">正在准备分享 PDF...</string>
+    <string name="status_generating_pdf">正在生成 PDF...</string>
+    <string name="status_initializing_sdk">正在初始化 ComPDF SDK...</string>
+    <string name="status_exporting_pdf">正在导出 PDF...</string>
+    <string name="status_rendering_pdf">正在渲染 PDF...</string>
+    <string name="status_exported_success">PDF 导出成功</string>
+    <string name="status_render_failed">PDF 渲染失败</string>
+
+    <!-- Inspector -->
+    <string name="inspector_title">PDF 信息检查</string>
+    <string name="inspector_metadata">文档元数据</string>
+    <string name="inspector_meta_pages">页数</string>
+    <string name="inspector_meta_paper_size">纸张尺寸</string>
+    <string name="inspector_meta_elapsed">生成耗时</string>
+    <string name="inspector_extracted_text">提取文字 · 第 1 页</string>
+    <string name="inspector_email_diagnostics">邮件解析诊断</string>
+    <string name="inspector_no_warnings">无警告</string>
+    <string name="inspector_warnings_count">%d 条警告</string>
+    <string name="inspector_attachments_header">附件列表（%d）</string>
+    <string name="inspector_no_text">（第 1 页未提取到可选文字）</string>
+    <string name="inspector_copied">已复制到剪贴板</string>
+
+    <!-- Settings -->
+    <string name="cd_toggle_theme">切换深浅色主题</string>
+    <string name="cd_navigate_back">返回</string>
+    <string name="cd_close">关闭</string>
+    <string name="settings_title">设置</string>
+    <string name="settings_section_preferences">偏好设置</string>
+    <string name="settings_language">语言</string>
+    <string name="settings_language_subtitle">应用显示语言</string>
+    <string name="settings_language_picker_subtitle">选择应用显示语言</string>
+    <string name="settings_language_system">跟随系统</string>
+    <string name="settings_language_system_desc">跟随设备系统语言</string>
+    <string name="settings_section_sdk_info">SDK 信息</string>
+    <string name="settings_version">版本号</string>
+    <string name="settings_version_subtitle">点击复制 SDK 版本号</string>
+    <string name="settings_version_copied">已复制 SDK 版本号到剪贴板</string>
+    <string name="settings_section_company_info">公司信息</string>
+    <string name="settings_about_compdfkit">关于 ComPDFKit</string>
+    <string name="settings_technical_support">技术支持</string>
+    <string name="settings_contact_sales">联系销售</string>
+    <string name="settings_support_email_subject">ComPDFKit Generation SDK 技术支持</string>
+    <string name="settings_privacy_policy">隐私政策</string>
+    <string name="settings_terms_of_service">服务条款</string>
+    <string name="settings_link_open_failed">无法打开浏览器，已复制链接</string>
+    <string name="settings_email_copied">未找到邮件应用，已复制邮箱地址</string>
+</resources>

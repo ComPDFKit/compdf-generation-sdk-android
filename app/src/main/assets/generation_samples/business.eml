@@ -1,0 +1,38 @@
+From: Taylor Chen <taylor@example.com>
+To: Alex Lee <alex@example.com>
+Cc: Product Team <product@example.com>
+Date: Mon, 14 Dec 2026 09:30:00 +0000
+Subject: Project handoff
+Message-ID: <handoff-sample@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="BOUNDARY_HANDOFF_SAMPLE"
+
+--BOUNDARY_HANDOFF_SAMPLE
+Content-Type: text/html; charset="UTF-8"
+
+<!DOCTYPE html>
+<html lang="en">
+<body style="font-family: sans-serif; color: #171c28; line-height: 1.6;">
+  <div style="color: #1a56db; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; border-bottom: 2px solid #1a56db; padding-bottom: 6px; margin-bottom: 14px;">Correspondence</div>
+  <h2 style="margin: 0 0 10px 0; color: #0f2547;">Project handoff</h2>
+  <p>Hi Alex,</p>
+  <p>Here is the sample handoff summary for the upcoming product launch. All design assets, user documentation, and integration notes have been consolidated in the shared workspace.</p>
+  <ul>
+    <li>Finalize onboarding guide and sample templates</li>
+    <li>Confirm staging environment deployment schedule</li>
+    <li>Review customer rollout checklist prior to launch</li>
+  </ul>
+  <p>Please review the attached checklist and share any feedback before Thursday.</p>
+  <p>Best regards,<br/>Taylor Chen</p>
+</body>
+</html>
+
+--BOUNDARY_HANDOFF_SAMPLE
+Content-Type: text/plain; name="handoff-checklist.txt"
+Content-Disposition: attachment; filename="handoff-checklist.txt"
+Content-Transfer-Encoding: base64
+
+UHJvamVjdCBIYW5kb2ZmIENoZWNrbGlzdA0KLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCjEuIFJldmlldyBvbmJvYXJkaW5nIGd1aWRlDQoyLiBWZXJpZnkgc3RhZ2luZyBkZXBsb3ltZW50DQozLiBDb25maXJtIHJvbGxvdXQgc2NoZWR1bGUN
+Cg==
+
+--BOUNDARY_HANDOFF_SAMPLE--

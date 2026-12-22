@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CSS for Print</title>
+<style>
+  body { font-family: sans-serif; color: #171c28; margin: 0; padding: 8px 4px; font-size: 13px; line-height: 1.65; }
+  .eyebrow { color: #1a56db; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; border-bottom: 2px solid #1a56db; padding-bottom: 8px; margin-bottom: 18px; }
+  h1 { font-size: 26px; color: #0f2547; margin: 0 0 10px 0; }
+  h2 { font-size: 16px; color: #0f2547; margin: 22px 0 8px 0; }
+  p { margin: 0 0 12px 0; color: #334155; }
+  pre { background: #102a5c; color: #e2e8f0; border-radius: 10px; padding: 16px 18px; font-family: monospace; font-size: 12px; line-height: 1.6; overflow: hidden; margin: 16px 0; }
+  .callout { background: #f3f5fd; border-left: 4px solid #1a56db; border-radius: 6px; padding: 12px 14px; margin: 16px 0; color: #1e293b; }
+  .page-break { page-break-before: always; }
+  .footer-note { margin-top: 28px; padding-top: 10px; border-top: 1px solid #cbd5e1; color: #1a56db; font-size: 11px; font-weight: 600; }
+</style>
+</head>
+<body>
+  <div class="eyebrow">Developer Notes</div>
+  <h1>CSS for print</h1>
+  <p>Print styles turn a web page into a clean, readable document tailored for offline review, archiving, and distribution.</p>
+
+  <pre>@media print {
+  nav, footer { display: none; }
+  body { font-size: 11pt; }
+  figure { break-inside: avoid; }
+}</pre>
+
+  <h2>Choose what to print</h2>
+  <p>Hide navigation bars, floating buttons, and interactive controls. Keep captions paired with their figures so the reader can follow every example without flipping back and forth.</p>
+
+  <h2>Set the page size</h2>
+  <p>Use the <code>@page</code> rule or <code>HtmlConversionOptions</code> to choose a paper size and leave comfortable room for running headers and page numbers in the margins.</p>
+
+  <div class="callout">
+    <strong>Tip:</strong> Switch between <code>PRINT</code> and <code>SCREEN</code> media types in the configuration panel to compare how CSS rules affect pagination and styling.
+  </div>
+
+  <div class="footer-note">ComPDF Generation SDK</div>
+
+  <div class="page-break"></div>
+  <div class="eyebrow">Developer Notes</div>
+  <h1>Page breaks</h1>
+  <p>Keep a section heading anchored to its opening paragraph, and avoid splitting compact tables or code listings awkwardly across two pages.</p>
+  <p>With ComPDF Generation SDK, HTML and CSS are rendered directly into an in-memory <code>CPDFDocument</code> ready for immediate viewing and export.</p>
+  <div class="footer-note">ComPDF Generation SDK</div>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material Design 3 Light Tokens (aligned with untitled.pen) -->
+    <color name="gen_surface">#FAF9FF</color>
+    <color name="gen_surface_container_lowest">#FFFFFF</color>
+    <color name="gen_surface_container_low">#F3F5FD</color>
+    <color name="gen_surface_container">#EDF0FA</color>
+    <color name="gen_surface_container_high">#E3E7F3</color>
+    <color name="gen_on_surface">#171C28</color>
+    <color name="gen_on_surface_variant">#485064</color>
+    <color name="gen_primary">#1A56DB</color>
+    <color name="gen_on_primary">#FFFFFF</color>
+    <color name="gen_primary_container">#DCE7FF</color>
+    <color name="gen_on_primary_container">#103579</color>
+    <color name="gen_tertiary_container">#E8E2FF</color>
+    <color name="gen_on_tertiary_container">#514080</color>
+    <color name="gen_outline">#777F91</color>
+    <color name="gen_outline_variant">#BFC6D6</color>
+    <color name="gen_mint">#C2F2E5</color>
+    <color name="gen_teal">#006955</color>
+    <color name="gen_orange">#FFE0CE</color>
+    <color name="gen_rust">#9B430B</color>
+    <color name="gen_scrim">#66111318</color>
+</resources>

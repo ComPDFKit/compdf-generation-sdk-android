@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="112dp"
+    android:height="96dp"
+    android:viewportWidth="112"
+    android:viewportHeight="96">
+    <!-- Subtle decorative curve and sparkles -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M24,42c2,10 10,16 18,16"
+        android:strokeWidth="1.2"
+        android:strokeColor="#6B93F5"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#1A56DB"
+        android:pathData="M34,15l1.2,2.4 2.4,1.2 -2.4,1.2 -1.2,2.4 -1.2,-2.4 -2.4,-1.2 2.4,-1.2z" />
+    <path
+        android:fillColor="#6B93F5"
+        android:pathData="M18,52a2,2 0 1,0 0,4a2,2 0 1,0 0,-4z" />
+
+    <!-- Tilted document card -->
+    <group
+        android:pivotX="66"
+        android:pivotY="48"
+        android:rotation="14">
+        <path
+            android:fillColor="#93B4FA"
+            android:pathData="M36,12h44a6,6 0 0,1 6,6v62a6,6 0 0,1 -6,6H36a6,6 0 0,1 -6,-6V18a6,6 0 0,1 6,-6z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M39,16h34l9,9v53a3,3 0 0,1 -3,3H39a3,3 0 0,1 -3,-3V19a3,3 0 0,1 3,-3z" />
+        <path
+            android:fillColor="#DCE7FF"
+            android:pathData="M73,16v9h9z" />
+        <!-- Document text lines -->
+        <path
+            android:fillColor="#1A56DB"
+            android:pathData="M45,32h26v3H45zM45,40h20v3H45zM45,48h16v3H45z" />
+        <!-- PDF badge -->
+        <path
+            android:fillColor="#1A56DB"
+            android:pathData="M58,56h34a3,3 0 0,1 3,3v14a3,3 0 0,1 -3,3H58a3,3 0 0,1 -3,-3V59a3,3 0 0,1 3,-3z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M63,62h4.2a2.6,2.6 0 0,1 0,5.2H65v2.8h-2V62zM65,63.8v1.6h2a0.8,0.8 0 0,0 0,-1.6H65zM72,62h3.5a3.5,3.5 0 0,1 0,7H72V62zM74,63.8v3.4h1.4a1.7,1.7 0 0,0 0,-3.4H74zM81,62h5.5v1.8H83v1.4h3v1.7h-3V70h-2V62z" />
+    </group>
+
+    <!-- Code tag badge -->
+    <group
+        android:pivotX="24"
+        android:pivotY="24"
+        android:rotation="-12">
+        <path
+            android:fillColor="#103579"
+            android:pathData="M10,16h24a3,3 0 0,1 3,3v12a3,3 0 0,1 -3,3H10a3,3 0 0,1 -3,-3V19a3,3 0 0,1 3,-3z" />
+        <path
+            android:fillColor="@android:color/transparent"
+            android:pathData="M15,22l-3,3 3,3M29,22l3,3 -3,3M23,21l-2,8"
+            android:strokeWidth="1.8"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>

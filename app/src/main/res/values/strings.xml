@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ComPDF Generation</string>
+    <string name="hub_title">ComPDF Generation</string>
+    <string name="hub_version_badge">v2.0.0</string>
+    <string name="hub_hero_tagline">HTML, Templates,\nEmail &amp; Programmatic\nLayout to PDF</string>
+    <string name="hub_section_scenarios">Scenarios</string>
+    <string name="hub_section_quick_presets">Quick presets</string>
+
+    <string name="scenario_html_title">HTML to PDF</string>
+    <string name="scenario_html_desc">Webpages, CSS @media &amp; Headers</string>
+    <string name="scenario_html_api">convertHtml</string>
+
+    <string name="scenario_template_title">Template + JSON</string>
+    <string name="scenario_template_desc">Dynamic invoices &amp; reports</string>
+    <string name="scenario_template_api">renderHtmlTemplate</string>
+
+    <string name="scenario_email_title">Email to PDF</string>
+    <string name="scenario_email_desc">EML &amp; MSG with attachments</string>
+    <string name="scenario_email_api">convertEmail</string>
+
+    <string name="scenario_layout_title">Programmatic Layout</string>
+    <string name="scenario_layout_desc">Tables, cards &amp; multi-size pages</string>
+    <string name="scenario_layout_api">PdfLayoutDocument</string>
+
+    <string name="preset_tech_article">Tech Article</string>
+    <string name="preset_invoice_json">Invoice JSON</string>
+    <string name="preset_business_eml">Business EML</string>
+    <string name="preset_delivery_report">Delivery Report</string>
+
+    <!-- Configuration labels -->
+    <string name="config_preset">Preset</string>
+    <string name="config_css_media">CSS media</string>
+    <string name="config_email_format">Email format</string>
+    <string name="config_paper_size">Paper size</string>
+    <string name="config_fixture">Fixture</string>
+    <string name="config_html_source">HTML source</string>
+    <string name="config_template_html">HTML template (Inja syntax)</string>
+    <string name="config_template_json">JSON data</string>
+    <string name="config_layout_title">Page 1 title (A4)</string>
+    <string name="config_layout_body">Page 1 body</string>
+    <string name="config_layout_page2_body">Page 2 body (US Letter)</string>
+    <string name="config_pick_local_file">Pick local file</string>
+    <string name="config_using_bundled_fixture">Using bundled fixture</string>
+    <string name="config_margins">Margins</string>
+    <string name="config_header_footer">Header/Footer</string>
+    <string name="config_header_title">Header title</string>
+    <string name="config_email_include_headers">Include Headers</string>
+    <string name="config_email_attachments">Attachments</string>
+    <string name="config_email_recover_eml">Recover EML</string>
+    <string name="config_email_parse_diagnostics">Parse Diagnostics</string>
+    <string name="config_layout_second_page">Append Page 2 (US Letter)</string>
+    <string name="config_layout_html_snippet">Embed HTML Snippet</string>
+
+    <!-- Actions & status -->
+    <string name="action_reset_defaults">Reset Defaults</string>
+    <string name="action_generate_pdf">Generate PDF</string>
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_share_pdf">Share PDF</string>
+    <string name="status_preparing_share">Preparing PDF to share...</string>
+    <string name="status_generating_pdf">Generating PDF...</string>
+    <string name="status_initializing_sdk">Initializing ComPDF SDK...</string>
+    <string name="status_exporting_pdf">Exporting PDF...</string>
+    <string name="status_rendering_pdf">Rendering PDF...</string>
+    <string name="status_exported_success">PDF exported successfully</string>
+    <string name="status_render_failed">Failed to render PDF</string>
+
+    <!-- Inspector -->
+    <string name="inspector_title">PDF inspector</string>
+    <string name="inspector_metadata">Document metadata</string>
+    <string name="inspector_meta_pages">Pages</string>
+    <string name="inspector_meta_paper_size">Paper size</string>
+    <string name="inspector_meta_elapsed">Elapsed</string>
+    <string name="inspector_extracted_text">Extracted text · Page 1</string>
+    <string name="inspector_email_diagnostics">Email diagnostics</string>
+    <string name="inspector_no_warnings">No warnings</string>
+    <string name="inspector_warnings_count">%d warnings</string>
+    <string name="inspector_attachments_header">Attachments (%d)</string>
+    <string name="inspector_no_text">(No selectable text on page 1)</string>
+    <string name="inspector_copied">Copied to clipboard</string>
+
+    <!-- Settings -->
+    <string name="cd_toggle_theme">Toggle theme</string>
+    <string name="cd_navigate_back">Back</string>
+    <string name="cd_close">Close</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_preferences">Preferences</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_subtitle">App display language</string>
+    <string name="settings_language_picker_subtitle">Choose app display language</string>
+    <string name="settings_language_system">System Default</string>
+    <string name="settings_language_system_desc">Follow device language</string>
+    <string name="settings_section_sdk_info">SDK Information</string>
+    <string name="settings_version">Version</string>
+    <string name="settings_version_subtitle">Tap to copy SDK version</string>
+    <string name="settings_version_copied">SDK version copied to clipboard</string>
+    <string name="settings_section_company_info">Company Information</string>
+    <string name="settings_company_website" translatable="false">https://www.compdf.com/</string>
+    <string name="settings_about_compdfkit">About ComPDFKit</string>
+    <string name="settings_technical_support">Technical Support</string>
+    <string name="settings_contact_sales">Contact Sales</string>
+    <string name="settings_support_email" translatable="false">support@compdf.com</string>
+    <string name="settings_support_email_subject">ComPDFKit Generation SDK Technical Support</string>
+    <string name="settings_copyright" translatable="false">© 2014-2026 PDF Technologies, Inc. All Rights Reserved.</string>
+    <string name="settings_privacy_policy">Privacy Policy</string>
+    <string name="settings_terms_of_service">Terms of Service</string>
+    <string name="settings_link_open_failed">Unable to open browser; link copied</string>
+    <string name="settings_email_copied">No email app found; email copied</string>
+</resources>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  body { font-family: sans-serif; color: #1e293b; margin: 0; padding: 20px; font-size: 13px; line-height: 1.6; }
+  .header { display: flex; justify-content: space-between; border-bottom: 2px solid #1a56db; padding-bottom: 14px; margin-bottom: 20px; }
+  .brand { font-size: 20px; font-weight: 700; color: #1a56db; }
+  .meta { text-align: right; color: #475569; font-size: 12px; }
+  .card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px 16px; margin-bottom: 18px; }
+  table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+  th { background: #eff6ff; color: #1e3a8a; text-align: left; padding: 8px 10px; border: 1px solid #cbd5e1; }
+  td { padding: 8px 10px; border: 1px solid #cbd5e1; }
+  .num { text-align: right; }
+  .total-row { font-weight: 700; background: #f8fafc; }
+  .footer { margin-top: 24px; font-size: 11px; color: #64748b; border-top: 1px dashed #cbd5e1; padding-top: 10px; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <div>
+      <div class="brand">{{ company_name }}</div>
+      <div>Commercial Invoice</div>
+    </div>
+    <div class="meta">
+      <div>Invoice #: {{ invoice_no }}</div>
+      <div>Date: {{ issue_date }}</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div><strong>Bill To:</strong> {{ customer_name }}</div>
+    <div><strong>Project:</strong> {{ project_name }}</div>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Description</th>
+        <th class="num">Qty</th>
+        <th class="num">Unit Price (USD)</th>
+        <th class="num">Amount (USD)</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for item in items %}
+      <tr>
+        <td>{{ item.name }}</td>
+        <td class="num">{{ item.qty }}</td>
+        <td class="num">{{ item.unit_price }}</td>
+        <td class="num">{{ item.amount }}</td>
+      </tr>
+      {% endfor %}
+      <tr class="total-row">
+        <td colspan="3" class="num">Total Due</td>
+        <td class="num">{{ total_amount }}</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="footer">
+    Notes: {{ notes }}
+  </div>
+</body>
+</html>

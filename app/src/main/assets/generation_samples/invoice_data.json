@@ -1,0 +1,23 @@
+{
+  "company_name": "Northwind Cloud Services",
+  "invoice_no": "INV-2026-0418",
+  "issue_date": "2026-12-14",
+  "customer_name": "Contoso Retail Inc.",
+  "project_name": "Sample Q4 Cloud Analytics Statement",
+  "items": [
+    {
+      "name": "Managed Analytics Cluster (Sample Item)",
+      "qty": 1,
+      "unit_price": "1,200.00",
+      "amount": "1,200.00"
+    },
+    {
+      "name": "Data Pipeline Storage Add-on (Sample Item)",
+      "qty": 2,
+      "unit_price": "150.00",
+      "amount": "300.00"
+    }
+  ],
+  "total_amount": "$1,500.00",
+  "notes": "Sample invoice data for demonstrating CPDFGeneration.renderHtmlTemplate()."
+}
